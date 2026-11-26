@@ -92,7 +92,7 @@ app_ui = ui.page_navbar(
     ),
     title="Data Visualization G9 · Houston Flights 2011",
     window_title="Data Visualization G9 · Houston Flights 2011",
-    header=ui.tags.link(rel="stylesheet", href="styles.css?v=3"),
+    header=ui.tags.link(rel="stylesheet", href="styles.css?v=4"),
     fillable=False,
     id="main_nav",
 )
