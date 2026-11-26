@@ -1,0 +1,16 @@
+[project]
+name = "houston-flights-dv"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "faicons>=0.2.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "plotly>=7.1.0",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "shiny>=1.9.0",
+    "shinywidgets>=0.8.2",
+]
